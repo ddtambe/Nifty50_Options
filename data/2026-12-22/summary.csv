@@ -1,0 +1,3 @@
+timestamp_ist,trade_date,expiry,spot,atm,pcr,max_pain,support,resistance,ce_oi_total,pe_oi_total,verdict
+2026-12-22 09:16,2026-12-22,2026-12-22,25563.35,25550,0.59,25600,25500,26000,246550330,145657265,Leaning Bearish
+2026-12-22 09:16,2026-12-22,2027-01-05,25563.35,25550,0.79,25700,25000,26000,6200740,4925700,Leaning Bearish
